@@ -1311,8 +1311,6 @@ button:hover, .tab-button:hover {
       .sit-intro{margin:0 0 16px;color:#374151;font-size:1rem}
       .sit-liste{display:grid;gap:10px}
       .sit-liste button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;width:100%;padding:16px 18px;border:2px solid #bfdbfe;border-radius:12px;background:#fff;font-size:1.05rem;font-weight:600;color:#1f2937;cursor:pointer;font-family:inherit;line-height:1.4;transition:border-color .15s,background .15s,transform .15s}
-      .sit-liste button span.sit-vers{margin-left:auto;font-size:.85rem;font-weight:700;color:#2563eb;text-align:right}
-      @media (max-width:560px){.sit-liste button{flex-wrap:wrap}.sit-liste button span.sit-vers{margin-left:0;order:3;flex-basis:100%;text-align:left}.sit-liste button::after{order:2;margin-left:auto}}
       .sit-liste button::after{content:"\203A";flex:none;font-size:1.6rem;line-height:1;color:#2563eb}
       .sit-liste button:hover,.sit-liste button:focus-visible{border-color:#2563eb;background:#dbeafe;outline:none;transform:translateX(3px)}
       .sit-liste button.sit-autre{border-style:dashed}
@@ -1320,13 +1318,13 @@ button:hover, .tab-button:hover {
     <h3>Tu ne sais pas par où commencer ?</h3>
     <p class="sit-intro">Choisis ce qui te ressemble.</p>
     <div class="sit-liste">
-      <button type="button" data-aller="budget"><span>Je veux savoir où passe mon argent</span><span class="sit-vers">Ton budget</span></button>
-      <button type="button" data-aller="retraite"><span>Je me demande combien il me faut pour la retraite</span><span class="sit-vers">Capital nécessaire</span></button>
-      <button type="button" data-aller="decaissement"><span>Je veux savoir combien de temps mon argent va durer une fois à la retraite</span><span class="sit-vers">Décaissement</span></button>
-      <button type="button" data-aller="acheter-louer"><span>J'hésite entre acheter et louer</span><span class="sit-vers">Acheter vs Louer</span></button>
-      <button type="button" data-aller="frais"><span>Je trouve que je paie trop de frais de placement</span><span class="sit-vers">Frais d'investissement</span></button>
-      <button type="button" data-aller="fiche"><span>Je rencontre un conseiller bientôt</span><span class="sit-vers">Fiche pour mon conseiller</span></button>
-      <button type="button" class="sit-autre" data-aller="diagnostic"><span>Je ne sais vraiment pas</span><span class="sit-vers">Diagnostic rapide, 2 minutes</span></button>
+      <button type="button" data-aller="budget"><span>Je veux savoir où passe mon argent</span></button>
+      <button type="button" data-aller="retraite"><span>Je me demande combien il me faut pour la retraite</span></button>
+      <button type="button" data-aller="decaissement"><span>Je veux savoir combien de temps mon argent va durer une fois à la retraite</span></button>
+      <button type="button" data-aller="acheter-louer"><span>J'hésite entre acheter et louer</span></button>
+      <button type="button" data-aller="frais"><span>Je trouve que je paie trop de frais de placement</span></button>
+      <button type="button" data-aller="fiche"><span>Je rencontre un conseiller bientôt</span></button>
+      <button type="button" class="sit-autre" data-aller="diagnostic"><span>Je ne sais vraiment pas</span></button>
     </div>
   </div>
   <script>
@@ -1476,15 +1474,13 @@ button:hover, .tab-button:hover {
     <h3 id="surveiller-titre" style="color:#2563eb;">À surveiller</h3>
     <ul class="surveiller-liste">
       <li class="surveiller-item">
-        <h4>Moins de conflits d'intérêts sur les fonds</h4>
-        <p>Les ACVM ont publié les règles finales qui interdisent la rétrofacturation, une rémunération de courtier à rembourser si tu vends tes fonds trop tôt.</p>
-        <a class="surveiller-lien" href="https://lautorite.qc.ca/grand-public/salle-de-presse/actualites/fiche-dactualite/les-acvm-publient-des-modifications-definitives-visant-a-interdire-la-retrofacturation-dans-le-cadre-du-placement-de-titres-de-fonds-dinvestissement" target="_blank" rel="noopener" aria-label="Ce que ça change pour toi : annonce de l'AMF sur l'interdiction de la rétrofacturation, s'ouvre dans un nouvel onglet">Ce que ça change pour toi</a>
-        <a class="surveiller-lien second" href="#" onclick="changeTab('frais');window.scrollTo(0,0);return false;">Calcule ce que tes frais te coûtent vraiment</a>
+        <h4>Ton REER 2027 : le plafond est connu</h4>
+        <p>L'ARC a annoncé les plafonds 2027 : tu pourras cotiser jusqu'à 35 390 $ à ton REER l'an prochain, un bon moment pour vérifier tes droits avant la date limite du 1er mars 2027. Les régulateurs canadiens rappellent de ne pas laisser la volatilité des marchés ou les conseils vus en ligne décider à ta place, et de te méfier des rendements élevés promis sans risque.</p>
       </li>
       <li class="surveiller-item">
-        <h4>Octobre : mois de l'éducation des investisseurs</h4>
-        <p>L'AMF met en avant des ressources gratuites pour investir de façon éclairée.</p>
-        <a class="surveiller-lien" href="https://lautorite.qc.ca/grand-public/salle-de-presse/actualites/fiche-dactualite/mois-de-leducation-des-investisseurs-les-acvm-preconisent-linvestissement-eclaire-et-la-prevention-de-la-fraude" target="_blank" rel="noopener" aria-label="À explorer ici : annonce de l'AMF sur le mois de l'éducation des investisseurs, s'ouvre dans un nouvel onglet">À explorer ici</a>
+        <h4>4 webinaires gratuits pour tes finances en novembre</h4>
+        <p>En novembre, mois de la littératie financière, tu peux suivre gratuitement 4 webinaires, dont un sur le crédit le 11 et un sur la retraite le 25.</p>
+        <a class="surveiller-lien" href="https://lautorite.qc.ca/journees-litteratie-financiere" target="_blank" rel="noopener" aria-label="Voir les webinaires de l'AMF, s'ouvre dans un nouvel onglet">Voir les webinaires</a>
       </li>
       <li class="surveiller-item">
         <h4>Vérifie avant d'investir</h4>
@@ -1840,6 +1836,8 @@ button:hover, .tab-button:hover {
   <p style="color:#6b7280;font-size:0.9em;margin-bottom:20px;">
     Accumuler est une chose. Vivre de son capital pendant des décennies en est une autre. Cet outil simule, année par année, à quel âge ton capital s'épuise selon tes dépenses, tes rentes et leur indexation. Une rente mal indexée perd du pouvoir d'achat chaque année, et c'est ton capital qui doit combler l'écart.
   </p>
+
+  <p style="font-size:0.9em;margin:-8px 0 20px;">Pour comprendre les risques derrière cet outil, lis l'article <a href="/blog/independance-financiere-y-rester.html">L'indépendance financière : y arriver, puis y rester</a>.</p>
 
   <div class="card">
     <div id="dec-lien" class="frais-lien"></div>
@@ -4383,6 +4381,7 @@ var BLOG_ARTICLES = [
       <p>Il ne s’agit plus seulement de faire croître son patrimoine, mais de s’assurer qu’il pourra financer notre mode de vie pendant plusieurs décennies, malgré les crises, l’inflation, les impôts et les mauvaises surprises.</p>
       <p>Pour moi, la véritable indépendance financière repose sur trois piliers : un capital suffisamment important, des réserves accessibles et un niveau de dépenses qui laisse une véritable marge de manœuvre. Car il y a peut-être pire que de travailler quelques années supplémentaires pour atteindre sa liberté financière. C’est de découvrir, dix ans après avoir quitté son emploi, qu’on doit retourner travailler parce qu’on avait sous-estimé ce qu’il fallait pour la préserver.</p>
       <div class="article-test-ultime">L’indépendance financière se mesure aussi à notre capacité de ne jamais être obligé de recommencer.</div>
+      <div class="passerelle"><p><strong>Teste ton propre scénario.</strong> Vois à quel âge ton capital pourrait s'épuiser selon tes dépenses et tes rentes.</p><button type="button" onclick="changeTab('decaissement');window.scrollTo(0,0)">Tester mon scénario de retraite</button></div>
       <h2>Sources</h2>
       <ul>
       <li>Aziz Guellouz, <a href="https://parlonscash.pro/blog/mythe-montant-magique.html">Le mythe du montant magique</a>, Parlons Cash, mai 2026</li>
@@ -8763,6 +8762,7 @@ function closeModal() {
       '<li>L\'impôt suit les règles 2026 du fédéral et du Québec pour une personne seule : paliers, montant personnel de base, montants pour âge et pour revenus de retraite, récupération de la PSV. Les crédits remboursables (solidarité, soutien aux aînés) et le fractionnement du revenu de pension entre conjoints ne sont pas inclus.</li>' +
       '<li>Dans le non enregistré, les distributions sont imposées chaque année selon leur nature, puis réinvesties. Le reste du rendement est un gain en capital, imposé à 50 % lors de la vente. La valeur de ta maison n\'est pas modélisée.</li>' +
       '<li>Le CRI devient accessible à 55 ans, sans plafond une fois transféré dans un FRV. Le revenu temporaire offert avant 55 ans n\'est pas modélisé. Le retrait minimum s\'applique au FERR et au FRV à partir de 72 ans.</li>' +
+      '<li>Le supplément de revenu garanti (SRG) n\'est pas calculé. Si tu le reçois, entre-le avec ta PSV dans une rente fixe. Dans la réalité, chaque dollar retiré d\'un REER ou d\'un FERR peut le réduire l\'année suivante, ce que l\'outil ne modélise pas.</li>' +
       '</ul></div>';
     h += '<div class="passerelle"><p><strong>Pourquoi le décaissement est-il plus difficile que l\'accumulation ?</strong> Les pièges qui guettent après l\'arrêt du travail.</p><button type="button" onclick="window.location.href=\'blog/independance-financiere-y-rester.html\'">Lire l\'article</button></div>';
     h += '<div class="passerelle"><p><strong>Tu rencontres un conseiller ?</strong> Imprime une fiche avec tes chiffres, tes hypothèses, les questions à poser et les documents à apporter.</p><button type="button" onclick="genererFicheConseiller()">Fiche pour mon conseiller</button></div>';
